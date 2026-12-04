@@ -1,10 +1,5 @@
 {
  "days": {
-  "2026-10-05": {
-   "profiles": 1000,
-   "likes": 0,
-   "comments": 0
-  },
   "2026-10-06": {
    "profiles": 1000,
    "likes": 0,
@@ -299,6 +294,11 @@
    "profiles": 120,
    "likes": 0,
    "comments": 0
+  },
+  "2026-12-04": {
+   "profiles": 0,
+   "likes": 0,
+   "comments": 0
   }
  },
  "caps": {
@@ -306,5 +306,5 @@
   "likes": 100,
   "comments": 50
  },
- "updated": "2026-12-03T22:32:22+03:00"
+ "updated": "2026-12-04T12:53:54+03:00"
 }
